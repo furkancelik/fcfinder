@@ -2,6 +2,10 @@
 
 [![Gem Version](https://badge.fury.io/rb/fcfinder.svg)](http://badge.fury.io/rb/fcfinder)
 
+> **Status:** Archived. Written in 2015 for Rails 4; no longer maintained.
+>
+> **Security:** the connector does not check that requested paths stay inside the configured folder (directory traversal). Do not expose it to untrusted users.
+
 Web File Manager For The Rails 
 Integrated in ckeditor and TinyMCE with File Explorer you can use as a quick and simple way.
 

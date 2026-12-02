@@ -2,6 +2,10 @@
 
 [![Gem Version](https://badge.fury.io/rb/fcfinder.svg)](http://badge.fury.io/rb/fcfinder)
 
+> **Durum:** Arşivlendi. 2015'te Rails 4 için yazıldı; artık geliştirilmiyor.
+>
+> **Güvenlik:** connector, istenen dosya yolunun ayarlanan klasörün içinde kaldığını denetlemiyor (dizin aşımı). Güvenilmeyen kullanıcılara açmayın.
+
 Rails İçin Web Dosya Gezgini 
 CKEditor ve Tinymce ile Hızlı ve Basit bir şekilde Entegreli olarak kullanabileceğiniz dosya gezgini.
 
